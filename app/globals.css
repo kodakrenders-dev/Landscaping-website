@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1B3A2D;
+  --color-accent: #C9A96E;
+  --color-background: #F7F5F0;
+  --color-dark: #111111;
+
+  --font-heading: var(--font-heading), serif;
+  --font-drama: var(--font-drama), serif;
+  --font-body: var(--font-body), sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Hide scrollbar for gallery */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
